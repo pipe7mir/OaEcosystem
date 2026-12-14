@@ -1,40 +1,44 @@
-<<<<<<< HEAD
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Ecosistema Oasis
 
-## Getting Started
+Plataforma web para una comunidad de iglesia, construida con **Next.js**. Reúne en un solo sitio la información pública de la comunidad y un panel de administración para gestionar el contenido.
 
-First, run the development server:
+## Funcionalidades
+
+**Sitio público**
+- Información de la iglesia y sus actividades
+- Sección *Conecta* para nuevos visitantes
+- Envío de peticiones de oración
+- Biblioteca de recursos
+
+**Panel de administración**
+- Editor de landing pages por secciones
+- Diseñador gráfico integrado (Fabric.js) para crear piezas visuales
+
+## Tecnologías
+
+Next.js (App Router) · React · TypeScript · Tailwind CSS · Fabric.js · Lucide Icons
+
+## Cómo ejecutarlo
 
 ```bash
+git clone https://github.com/pipe7mir/OaEcosystem.git
+cd OaEcosystem
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000) en el navegador. Las instrucciones de despliegue están en [DEPLOY.md](DEPLOY.md).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estructura
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── (public)/   # conecta, iglesia, peticiones, recursos
+│   └── admin/      # landing pages y diseñador
+└── components/     # componentes de landing y del panel
+```
 
-## Learn More
+## Autor
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-=======
-# OaEcosystem
->>>>>>> 6fee32a8a2da56cf95be591e57be611b2bd48c7e
+**Carlos Felipe Miranda Laguna** — [LinkedIn](https://www.linkedin.com/in/carlosfmiranda) · [GitHub](https://github.com/pipe7mir)
